@@ -1,0 +1,4 @@
+flask
+instagrapi
+rapidfuzz
+python-dotenv
